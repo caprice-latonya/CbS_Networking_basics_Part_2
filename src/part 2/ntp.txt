@@ -1,0 +1,12 @@
+Для взаимодействия между ntp-клиентом и ntp-сервером используется 
+протокол четвертого (транспортного) уровня UDP - User Datagram Protocol.
+
+Для NTP протокол использует порт 123 в качестве Source Port и Destination 
+Port.
+
+Значение Transmit Timestamp в первом NTP-пакете от клиента:
+Transmit Timestamp: Mar  1, 2002 00:18:16.459950764 UTC
+
+Значение Transmit Timestamp в следующем NTP-пакете от клиента (после того,
+как отработал сервер):
+Transmit Timestamp: Aug 15, 2025 14:41:22.846043852 UTC
